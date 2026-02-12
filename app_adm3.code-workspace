@@ -1,0 +1,32 @@
+{
+    "folders": [
+        {
+            "path": "app_adm"
+        },
+        {
+            "path": "wizinho_design_system"
+        },
+        {
+            "path": "usuario_module"
+        },
+        {
+            "path": "dependency_module"
+        },
+        {
+            "path": "auth_module"
+        },
+        {
+            "path": "parceiro_module"
+        },
+        {
+            "path": "categoria_module"
+        },
+        {
+            "path": "movimentacao_module"
+        },
+        {
+            "path": "app_user"
+        }
+    ],
+    "settings": {}
+}

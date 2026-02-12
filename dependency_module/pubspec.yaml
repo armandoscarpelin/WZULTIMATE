@@ -1,0 +1,46 @@
+name: dependency_module
+description: "A new Flutter package project."
+version: 0.0.1
+homepage:
+
+environment:
+  sdk: '>=3.4.1 <4.0.0'
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http: ^1.2.2
+
+  shared_preferences: ^2.3.2  # ✅ Versão atual e estável
+
+  url_launcher: ^6.3.1
+
+  intl: ^0.18.1
+
+  flutter_animate: ^4.3.0  
+  
+  google_fonts: ^6.1.0      
+  
+  flutter_multi_formatter: ^2.5.0
+
+  mask_text_input_formatter: ^2.7.0
+
+  # Adicione outras dependências aqui se necessário
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  # Para adicionar assets ao seu pacote (se necessário futuramente)
+  # assets:
+  #   - images/
+
+  # Para fontes customizadas, se desejar no futuro
+  # fonts:
+  #   - family: NomeDaFonte
+  #     fonts:
+  #       - asset: fonts/NomeDaFonte-Regular.ttf
